@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>My Portfolio</h1>
+      <a href="login.html">Admin Login</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero/Profile Section -->
+    <section id="profile-section">
+      <div class="profile-container">
+        <h1>Loading...</h1>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about-section">
+      <h2>About Me</h2>
+      <p>Loading...</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills-section">
+      <h2>Skills</h2>
+      <div class="skills-container">
+        <p>Loading...</p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects-section">
+      <h2>Projects</h2>
+      <div class="projects-container">
+        <p>Loading...</p>
+      </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates-section">
+      <h2>Certificates</h2>
+      <div class="certificates-container">
+        <p>Loading...</p>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education-section">
+      <h2>Education</h2>
+      <div class="education-container">
+        <p>Loading...</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact-section">
+      <h2>Contact</h2>
+      <div class="contact-info">
+        <p>Loading...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 My Portfolio. Built with HTML, CSS, JavaScript & Firebase</p>
+  </footer>
+
+  <script type="module">
+    import { loadPortfolioData, displayProfile, displayAbout, displaySkills, displayProjects, displayCertificates, displayEducation, displayContact } from './portfolio.js';
+
+    // Load portfolio data and display it
+    loadPortfolioData((data) => {
+      if (data) {
+        displayProfile(data);
+        displayAbout(data);
+        displaySkills(data);
+        displayProjects(data);
+        displayCertificates(data);
+        displayEducation(data);
+        displayContact(data);
+      }
+    });
+  </script>
+</body>
+</html>
